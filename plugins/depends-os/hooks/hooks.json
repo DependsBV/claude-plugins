@@ -1,0 +1,16 @@
+{
+  "description": "Depends OS: a short reminder on every turn to read the brand from the Depends OS MCP server first. The text is lib/mcp/plugin-herinnering.ts in the Depends OS repository.",
+  "hooks": {
+    "UserPromptSubmit": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "echo 'Depends OS (MCP server depends-os) holds the approved data of each brand in this workspace: voice, facts with their source, keywords, pages and Search Console. For work on a brand (writing, rewriting, SEO, GEO, a fact about the brand) it is the first source: get_briefing before writing about one topic or page, search_memory for a fact. A brand fact that Depends OS does not return is not known.'",
+            "timeout": 5
+          }
+        ]
+      }
+    ]
+  }
+}

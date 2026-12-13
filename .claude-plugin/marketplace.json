@@ -1,0 +1,14 @@
+{
+  "name": "depends",
+  "owner": {
+    "name": "Depends"
+  },
+  "description": "Plugins by Depends for Claude Code: Depends OS, the workspace for SEO and GEO content per brand.",
+  "plugins": [
+    {
+      "name": "depends-os",
+      "source": "./plugins/depends-os",
+      "description": "Depends OS in Claude Code: the MCP server with the brand data, and a short reminder on every turn to read the brand there first."
+    }
+  ]
+}

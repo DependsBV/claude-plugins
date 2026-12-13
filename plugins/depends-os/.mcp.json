@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "depends-os": {
+      "type": "http",
+      "url": "https://www.depends.app/api/v1/mcp"
+    }
+  }
+}

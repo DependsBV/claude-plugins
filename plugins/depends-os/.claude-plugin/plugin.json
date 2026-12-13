@@ -1,0 +1,8 @@
+{
+  "name": "depends-os",
+  "version": "1.0.0",
+  "description": "Depends OS in Claude Code: the MCP server with the brand data, and a short reminder on every turn to read the brand there first.",
+  "author": { "name": "Depends" },
+  "homepage": "https://www.depends.app",
+  "keywords": ["seo", "geo", "brand", "mcp"]
+}
